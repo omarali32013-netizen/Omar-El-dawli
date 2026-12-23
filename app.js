@@ -44,35 +44,28 @@ let db = null, isLive = false, fsMod = null;
 /* ============ أماكن الصور المحلية (ضع صورك بنفس الأسماء داخل assets/) ============ */
 const ASSETS = {
   outings: {
-    hira: 'assets/outings/hira.jpg',
-    clock: 'assets/outings/clock-tower.jpg',
-    zaher: 'assets/outings/zaher-palace.jpg',
-    heritage: 'assets/outings/heritage-museum.jpg',
-    jabalOmar: 'assets/outings/jabal-omar.jpg',
-    makkahMall: 'assets/outings/makkah-mall.jpg',
-    sharaeMall: 'assets/outings/sharae-mall.jpg',
-    kingAbdullah: 'assets/outings/king-abdullah-park.jpg',
-    wafaPark: 'assets/outings/wafa-park.jpg',
-    makkahYard: 'assets/outings/makkah-yard.jpg',
-    newWalkway: 'assets/outings/new-walkway.jpg',
-    hokair: 'assets/outings/hokair-time.jpg'
+    hira: 'hira.jpg',
+    clock: 'clock-tower.jpg',
+    zaher: 'zaher-palace.jpg',
+    heritage: 'heritage-museum.jpg',
+    jabalOmar: 'jabal-omar.jpg',
+    makkahMall: 'makkah-mall.jpg',
+    sharaeMall: 'sharae-mall.jpg',
+    kingAbdullah: 'king-abdullah-park.jpg',
+    wafaPark: 'wafa-park.jpg',
+    makkahYard: 'makkah-yard.jpg',
+    newWalkway: 'new-walkway.jpg',
+    hokair: 'hokair-time.jpg'
   },
   fields: {
-    faqeehKaakia: 'assets/fields/faqeeh-kaakia.jpg',
-    elite: 'assets/fields/elite-pitch.jpg',
-    jawhara: 'assets/fields/jawhara-pitch.jpg',
-    abtal: 'assets/fields/abtal-pitch.jpg',
-    hadaba: 'assets/fields/hadaba-pitch.jpg'
+    faqeehKaakia: '',
+    elite: '',
+    jawhara: '',
+    abtal: '',
+    hadaba: ''
   },
-  players: {
-    p1:'assets/players/hamza-amr.jpg', p2:'assets/players/omar-ali.jpg', p3:'assets/players/hamza-khaled.jpg',
-    p4:'assets/players/ahmed-farag.jpg', p5:'assets/players/moaz.jpg', p6:'assets/players/abdo.jpg',
-    p7:'assets/players/omar-bakry.jpg', p8:'assets/players/seif-ahmed.jpg', p9:'assets/players/amr-mostafa.jpg',
-    p10:'assets/players/anas-ayoub.jpg', p11:'assets/players/mohamed-labib.jpg', p12:'assets/players/seif-ibrahim.jpg',
-    p13:'assets/players/eyad-amr.jpg', p14:'assets/players/anas-zaher.jpg'
-  }
+  players: {}
 };
-
 const DEFAULT_OUTINGS = [
   {id:'o1',ar:'حي حراء الثقافي ومعرض الوحي',en:'Hira Cultural District',area:'جبل النور',loc:'https://maps.google.com/?q=Hira+Cultural+District+Makkah',x:475,y:135,desc:'وجهة ثقافية وتفاعلية عند جبل النور.',img:ASSETS.outings.hira,symbol:'🕌',startAt:''},
   {id:'o2',ar:'متحف برج الساعة والشرفة',en:'Clock Tower Museum',area:'أبراج البيت',loc:'https://maps.google.com/?q=Abraj+Al+Bait+Makkah',x:295,y:215,desc:'إطلالة بانورامية ومتحف فلكي في قلب مكة.',img:ASSETS.outings.clock,symbol:'🕰️',startAt:''},
